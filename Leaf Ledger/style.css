@@ -1,0 +1,47 @@
+body{
+    margin:0;
+    background:#87ceeb;
+    font-family:sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+}
+
+#menu{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+    text-align:center;
+}
+
+button{
+
+    font-size:24px;
+
+    padding:15px 40px;
+
+    cursor:pointer;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#55bb55;
+
+    color:white;
+}
+
+button:hover{
+
+    background:#449944;
+
+}
